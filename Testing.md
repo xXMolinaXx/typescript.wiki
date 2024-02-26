@@ -20,3 +20,5 @@
 ### Deuda tecnica
 La deuda técnica es el costo del trabajo adicional causado por la elección de la solución más rápida en lugar de la más efectiva. Si bien, en ocasiones, la deuda técnica vale la pena, es importante que tu equipo comprenda las ventajas y las desventajas de las decisiones apresuradas y cómo gestionar el retrabajo de una manera eficiente. En este artículo, explicamos qué es la deuda técnica, compartimos técnicas para evitarla y echamos un vistazo a cómo diferenciar entre las decisiones valiosas y las que no lo son
  
+![image](https://github.com/xXMolinaXx/typescript/assets/42689547/614b6793-4c05-4b9d-8147-8a91b5b1c5bc)
+piramide de trofeo
